@@ -1,0 +1,25 @@
+# Dependencias de Node
+node_modules/
+
+# Archivos de producción y compilación
+out/
+dist/
+
+# Archivos temporales de pruebas y cobertura de código
+.vscode-test/
+coverage/
+*.lcov
+
+# Registros de errores de NPM y Yarn
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración local de VS Code que no debe compartirse
+.vscode/launch.json
+.vscode/tasks.json
